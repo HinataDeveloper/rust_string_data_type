@@ -1,3 +1,3 @@
 # String Manipulation in Rust Programming Language.
 
-## String manipulation in Rust language
+## You can find all my practices in snapshots folder.

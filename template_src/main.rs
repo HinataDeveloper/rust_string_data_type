@@ -1,8 +1,8 @@
 // main.rs
-// Date: ... ... ... 2026
+// Date: Thu Dec 10 2026
 // Educational and Practice Rust Programming Language Code
 
-// Project: ...
+// Project: Learning String Data Type in Rust Programming Language
 // Goal: ...
 // Dependency: ...
 
