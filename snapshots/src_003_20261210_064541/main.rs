@@ -31,20 +31,20 @@ fn main() {
 
     let message_one = String::from("greeting");
     let char_array = message_one.chars();
-    let mut message_captalized = String::new();
+    let mut message_capitalized = String::new();
 
-    println!("before captalize: {message_one}");
+    println!("before capitalize: {message_one}");
 
     for (index, value) in char_array.enumerate() {
         if index == 0 {
             let upper = value.to_uppercase().next().unwrap_or(' ');
-            message_captalized.push(upper);
+            message_capitalized.push(upper);
         } else {
-            message_captalized.push(value);
+            message_capitalized.push(value);
         }
     }
 
-    println!("after capitalized: {message_captalized}");
+    println!("after capitalized: {message_capitalized}");
 
     println!("\nThe End ...\n");
 }
