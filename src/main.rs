@@ -3,7 +3,7 @@
 // Educational and Practice Rust Programming Language Code
 
 // Project: Learning String Data Type in Rust Programming Language
-// Goal: Capitalizing a string data type
+// Goal: ...
 // Dependency: ...
 
 // Kernel Version: 7.3.7-300.fc45.x86_64
@@ -15,7 +15,7 @@
 // host: x86_64-unknown-linux-gnu
 // release: 1.102.0-nightly
 // LLVM version: 23.1.6
-
+ 
 // cargo 1.102.0-nightly (ae8f06eb4 2026-11-21)
 // release: 1.102.0-nightly
 // commit-hash: ae8f06eb41b8c4a534d0f280f1b9d287f45ead73
@@ -28,23 +28,6 @@
 
 fn main() {
     println!("\n");
-
-    let message_one = String::from("greeting");
-    let char_array = message_one.chars();
-    let mut message_captalized = String::new();
-
-    println!("before captalize: {message_one}");
-
-    for (index, value) in char_array.enumerate() {
-        if index == 0 {
-            let upper = value.to_uppercase().next().unwrap_or(' ');
-            message_captalized.push(upper);
-        } else {
-            message_captalized.push(value);
-        }
-    }
-
-    println!("after capitalized: {message_captalized}");
 
     println!("\nThe End ...\n");
 }
